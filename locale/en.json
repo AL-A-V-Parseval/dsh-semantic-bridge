@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Semantic Bridge",
+    "description": "Choose source and rewrite models to simplify technical replies. Off by default. Rewrites are stored locally, separately from the original conversation."
+  }
+}

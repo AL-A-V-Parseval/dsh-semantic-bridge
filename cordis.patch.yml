@@ -1,0 +1,4 @@
+- insert:
+    - id: semantic-bridge
+      name: '@local/semantic-bridge'
+      config: {}
